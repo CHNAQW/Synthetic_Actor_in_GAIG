@@ -22,6 +22,8 @@ Independent users are strongly discouraged from using Claude or any Anthropic-po
 
 # Synthetic_Actor_in_GAIG
 
+[![License: CHNAQW-Synthetic-NC-1.1](docs/badges/license-custom.svg)](License)
+
 This repository contains materials and data from an ongoing academic research project. As the research is presented at an academic forum and its abstract has been accepted for inclusion in the forum's abstract collection, this repository is made publicly available to facilitate academic exchange and discussion.
 
 本仓库存放一项正在进行的学术研究项目所使用的相关材料与数据。本研究已在学术论坛上进行报告，相关摘要亦已获摘要集收录。为促进学术交流与讨论，现将本仓库公开。
