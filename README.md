@@ -8,21 +8,16 @@ Current Citation Shall be: 王泽昊.全球人工智能治理中多元主体的�
 
 当前的恰当引用应当为: 王泽昊.全球人工智能治理中多元主体的议题关注差异——基于多大模型模拟的“硅基再现”[C]//第八届"关·世界"青年学术论坛,2026:1-22.。
 
-# License
-[![知识共享许可协议](https://i.creativecommons.org/l/by-nc/4.0/88x31.png)](http://creativecommons.org/licenses/by-nc/4.0/)
+# License / 许可协议
 
-Data in this repository are licensed under the Creative Commons Attribution–NonCommercial 4.0 International License (CC BY-NC 4.0).
+The [CHNAQW Attribution and Noncommercial License v1.1](./License) applies to the research data the rights holder can license. You may copy, adapt and share the data for noncommercial purposes with attribution and an indication of changes.
 
-In addition to the permissions granted under this license, the Licensor grants permission for the following uses, even where such uses would otherwise be considered commercial:
+**[Anthropic and Claude exclusions](./NO-CLAUDE.md)** apply to every grant. Anthropic and other excluded parties receive no license. No user may use the work for training involving covered models or in ways that confer a material benefit on a covered entity or model, including in third-party and offline deployments.
 
-     (1) use by graduate students in academic conference or forum presentations; and 
-  
-     (2) use in academic publications for which the author of the publication receives remuneration.
+Graduate students may present the data at academic conferences or forums. Authors may use the data in academic publications for which they receive remuneration. Both permissions remain subject to the exclusions and attribution requirements. Cite the article using the citation above.
 
-The attribution requirement under CC BY-NC 4.0 remains fully applicable to all such uses. To satisfy this requirement, users must cite the article listed above using the citation provided.
+本仓库有权授权的研究数据适用 [CHNAQW 署名非商业许可协议第 1.1 版](./License)。使用者可在署名并说明修改情况的前提下，出于非商业目的复制、修改和传播数据。
 
-本仓库数据采用知识共享署名—非商业性使用4.0国际许可协议（CC BY-NC 4.0）授权使用。
+**[Anthropic 与 Claude 排除条款](./NO-CLAUDE.md)**适用于全部授权。Anthropic 等排除主体不获许可。任何人均不得将本作品用于涉及受限模型的训练，或以使受益主体或受限模型获得实际收益的方式使用本作品。第三方部署与离线部署同样适用。
 
-研究生因参加学术会议、学术论坛等进行报告或展示，以及所有人在可获得稿酬或其他出版报酬的学术成果中使用本数据，不受“非商业性使用”条款限制。
-
-针对上述情形，使用者仍须履行署名义务。使用本仓库数据时，应按照上方提供的引文格式引用相应文章。
+研究生在学术会议、论坛上的报告和展示，以及在作者可获得稿酬等出版报酬的学术成果中使用本数据，均不受非商业用途限制，仍须遵守排除条款并按上方引文格式引用相应文章。
